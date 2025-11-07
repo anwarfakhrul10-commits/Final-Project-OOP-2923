@@ -1,0 +1,18 @@
+{
+  "name": "lunareads",
+  "version": "1.0.0",
+  "description": "LunaReads - Author and Book Reading Tracker",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "Fakhrul Anwar",
+  "license": "MIT",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-packager": "^17.1.2"
+  }
+}

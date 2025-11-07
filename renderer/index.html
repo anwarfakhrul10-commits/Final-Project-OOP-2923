@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>🌙 LunaReads</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">🌙 LunaReads</div>
+    <div class="links">
+      <a href="./index.html" class="active">Home</a>
+      <a href="./tracker.html">My Reading List</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>LunaReads</h1>
+      <p class="tagline">Discover authors. Explore stories. Track your reading journey.</p>
+    </section>
+
+    <div class="search-controls">
+      <select id="filterType" class="filter">
+        <option value="author">Search by Author</option>
+        <option value="book">Search by Book</option>
+      </select>
+    </div>
+
+
+    <!-- Search Box -->
+    <div id="explore" class="search-box">
+      <input id="q" type="text" placeholder="Search">
+      <button id="btnSearch">🔍 Search</button>
+    </div>
+
+    <div id="msg" class="msg"></div>
+    <div id="results" class="grid"></div>
+
+<!-- Featured Authors Section -->
+<section class="featured">
+  <h2>Featured Authors 🌟</h2>
+  <div class="featured-grid">
+    <div class="featured-card">
+      <img src="https://covers.openlibrary.org/a/olid/OL34184A-M.jpg" alt="Roald Dahl">
+      <h3>Roald Dahl</h3>
+      <p>Beloved British storyteller behind classics like <em>Matilda</em> and <em>Charlie and the Chocolate Factory</em>.</p>
+    </div>
+
+    <div class="featured-card">
+      <img src="https://covers.openlibrary.org/a/olid/OL26320A-M.jpg" alt="J.K. Rowling">
+      <h3>J.R.R. Tolkien</h3>
+      <p>John Ronald Reuel Tolkien was an English writer and philologist. He was the author of the high fantasy works <em>The Hobbit</em> and <em>The Lord of the Rings</em>.</p>
+    </div>
+
+    <div class="featured-card">
+      <img src="https://covers.openlibrary.org/a/olid/OL18319A-M.jpg" alt="George Orwell">
+      <h3>Mark Twain</h3>
+      <p>American humorist and novelist who wrote <em>Adventures of Huckleberry Finn</em> and <em>Tom Sawyer</em>.</p>
+    </div>
+
+    <div class="featured-card">
+      <img src="https://covers.openlibrary.org/a/olid/OL23919A-M.jpg" alt="Mark Twain">
+      <h3>J.K Rowling</h3>
+      <p>Creator of the <em>Harry Potter</em> series, whose world of magic continues to inspire millions.</p>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="footer">
+    <p>🌙 LunaReads &copy; 2025 • Read. Reflect. Repeat.</p>
+  </footer>
+
+  <script src="./index.js"></script>
+</body>
+</html>
